@@ -71,13 +71,18 @@ No generic sidebar dashboard — SaveWarp features a custom-painted **Chrono-Dec
 
 ---
 
-## Download & Run (No Setup Needed!)
+## Download & Install (No Setup Needed!)
 
-Grab the latest standalone executable from [**GitHub Releases**](https://github.com/Kimobest/savewarp/releases):
+Grab the installer or direct portable executable for your OS from [**GitHub Releases**](https://github.com/Kimobest/savewarp/releases):
 
-* **Windows:** Download `savewarp-windows-x86_64.zip`, unzip, and double-click **`SaveWarp.exe`**.
-* **Linux:** Download `savewarp-linux-x86_64.tar.gz`, extract, and run `./savewarp`.
-* **macOS (Apple Silicon):** Download `savewarp-macos-arm64.tar.gz`, extract, and run `./savewarp`.
+| Platform | File | How to Use |
+|---|---|---|
+| **Windows (Installer)** | `SaveWarp-0.1.0-Setup.exe` | Standard setup wizard with Start Menu & Desktop shortcut (Recommended) |
+| **Windows (Portable)** | `SaveWarp-windows-x86_64.exe` | Direct standalone `.exe` — just double-click and run, no install needed |
+| **macOS (Apple Silicon)** | `SaveWarp-macos-arm64.dmg` | Open `.dmg` and drag `SaveWarp.app` into **Applications** |
+| **Ubuntu / Debian / Mint** | `savewarp_0.1.0_amd64.deb` | Install with `sudo apt install ./savewarp_0.1.0_amd64.deb` |
+| **Linux (Portable)** | `savewarp-linux-x86_64.tar.gz` | Extract and run `./savewarp` |
+| **Integrity Check** | `SHA256SUMS.txt` | Verify download authenticity with `sha256sum -c SHA256SUMS.txt` |
 
 > **Tip:** Want to preview the interface right away? Launch with `SaveWarp.exe --demo` (or click **"Try Safe Demo Vault"** on the welcome screen)!
 
