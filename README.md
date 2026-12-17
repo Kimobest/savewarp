@@ -49,10 +49,16 @@ Corrupted save files, accidental deaths in Steel Soul / Hardcore mode, broken mo
 
 ---
 
-## Desktop App Preview
+## Chrono-Deck Desktop Interface
+
+No generic sidebar dashboard — SaveWarp features a custom-painted **Chrono-Deck** gaming interface built natively in Rust with `egui::Painter` (~0% CPU idle, zero FPS drop):
+
+* **Game Cartridge Dock** with genre-colored neon stripes and live radar watch status
+* **Interactive Orbital Timeline** with a glowing **Time-Warp Bezier Arc** aiming from `LIVE NOW` to any selected checkpoint
+* **Compression Donut Gauge** showing real-time space saved, SHA-256 fingerprint, and 1-click **Engage Time-Warp Restore**
 
 <div align="center">
-  <img src="assets/app-preview.png" alt="SaveWarp Native Rust Desktop App" width="90%" />
+  <img src="assets/app-preview.png" alt="SaveWarp Chrono-Deck Native Rust Desktop App" width="90%" />
 </div>
 
 ---
