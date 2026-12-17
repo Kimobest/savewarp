@@ -1,0 +1,3 @@
+*.rs linguist-language=Rust
+*.md linguist-documentation
+assets/** linguist-vendored

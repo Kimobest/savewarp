@@ -1,0 +1,42 @@
+[package]
+name = "savewarp"
+version = "0.1.0"
+edition = "2021"
+authors = ["Kareem Alaa <151074747+Kimobest@users.noreply.github.com>"]
+description = "Time Machine & Automatic Backup Manager for PC Game Saves — native desktop app in Rust with SHA-256 deduplication, auto-watch, and 1-click crash-safe restore."
+license = "MIT"
+repository = "https://github.com/Kimobest/savewarp"
+keywords = ["gaming", "backup", "save-manager", "egui", "desktop"]
+categories = ["games", "gui", "filesystem"]
+readme = "README.md"
+
+[lib]
+name = "savewarp"
+path = "src/lib.rs"
+
+[[bin]]
+name = "savewarp"
+path = "src/main.rs"
+
+[dependencies]
+chrono = { version = "0.4", features = ["serde"] }
+directories = "5.0"
+eframe = { version = "0.31", default-features = false, features = ["glow", "default_fonts"] }
+image = { version = "0.25", default-features = false, features = ["png"] }
+open = "5.3"
+rfd = { version = "0.15", default-features = false, features = ["xdg-portal"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.10"
+thiserror = "2.0"
+walkdir = "2.5"
+zip = { version = "2.2", default-features = false, features = ["deflate"] }
+
+[dev-dependencies]
+tempfile = "3.13"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = "symbols"
